@@ -1,0 +1,3 @@
+Colocar aqui as capturas de tela listadas na secao 8 do README.md:
+01_menu.png  02_cadastro.png  03_listagem.png  04_busca.png  05_edicao_remocao.png
+06_calculo.png  07_arquivo.png  08_relatorio.png  09_memoria.png
