@@ -1,0 +1,35 @@
+x
+99
+1
+abc
+-5
+0
+2001
+
+Gustavo Alves
+Analista de RH
+Recursos Humanos
+dez
+-100
+0
+3000
+400
+5000
+100
+abc
+30
+2
+Teste de entradas inválidas
+2
+6
+9999
+6
+2001
+talvez
+N
+3
+2001
+6
+2001
+S
+0

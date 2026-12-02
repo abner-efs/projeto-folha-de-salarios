@@ -1,0 +1,90 @@
+1
+1001
+Ana Paula Souza
+Analista de Sistemas
+Tecnologia
+4500
+800
+150
+1
+Vale-transporte e plano de saúde
+1
+1002
+Bruno Lima
+Desenvolvedor Júnior
+Tecnologia
+2800
+500
+0
+0
+
+1
+1003
+Carla Mendes
+Gerente Financeira
+Financeiro
+9500
+1200
+600
+2
+Carro da empresa
+1
+1004
+Daniel Rocha
+Auxiliar Administrativo
+Administrativo
+1600
+300
+50
+0
+Contrato temporário até dezembro
+1
+1005
+Eduarda Nunes
+Contadora
+Financeiro
+5200
+700
+200
+1
+Horário flexível
+1
+1001
+1006
+Fábio Teixeira
+Estagiário
+Tecnologia
+1412
+0
+0
+0
+Estágio de 6 meses
+2
+3
+1003
+4
+an
+7
+1002
+8
+1
+6
+1006
+S
+5
+1004
+
+
+
+1750
+
+
+
+Efetivado em novembro
+12
+10
+1004
+9
+1005
+11
+0

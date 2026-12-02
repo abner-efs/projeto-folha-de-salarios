@@ -1,0 +1,35 @@
+================================================================================================================================
+                                            RELATÓRIO DA FOLHA DE SALÁRIOS - EQUIPE 4
+                                            Gerado em 02/12/2026 09:13 | 5 funcionário(s)
+================================================================================================================================
+Matr.   Nome                   Cargo              Departamento     Sal.base     Benef.      INSS      IRRF     Desc.     Líquido
+--------------------------------------------------------------------------------------------------------------------------------
+1001    Ana Paula Souza        Analista de Sistem Tecnologia        4500.00     800.00    448.82    206.09    150.00     4495.09
+        Obs.: Vale-transporte e plano de saúde
+1002    Bruno Lima             Desenvolvedor Júni Tecnologia        2800.00     500.00    234.82     22.95      0.00     3042.23
+1003    Carla Mendes           Gerente Financeira Financeiro        9500.00    1200.00    908.86   1362.29    600.00     7828.85
+        Obs.: Carro da empresa
+1004    Daniel Rocha           Auxiliar Administr Administrativo    1750.00     300.00    136.32      0.00     50.00     1863.68
+        Obs.: Efetivado em novembro
+1005    Eduarda Nunes          Contadora          Financeiro        5200.00     700.00    546.82    341.54    200.00     4811.64
+        Obs.: Horário flexível
+--------------------------------------------------------------------------------------------------------------------------------
+TOTAIS                                                             23750.00    3500.00   2275.64   1932.86   1000.00    22041.50
+
+RESUMO GERAL
+  Funcionários            : 5
+  Total bruto (base+benef): R$ 27250.00
+  Total de encargos (INSS+IRRF): R$ 4208.50
+  Total de descontos      : R$ 1000.00
+  Total líquido a pagar   : R$ 22041.50
+  Salário líquido médio   : R$ 4408.30
+  Maior líquido           : Carla Mendes (R$ 7828.85)
+  Menor líquido           : Daniel Rocha (R$ 1863.68)
+
+TOTAIS POR DEPARTAMENTO
+  Departamento           Qtd.      Sal. base       Líquido
+  Tecnologia                2        7300.00        7537.33
+  Financeiro                2       14700.00       12640.49
+  Administrativo            1        1750.00        1863.68
+
+Parâmetros: INSS progressivo (7,5% / 9% / 12% / 14%, teto R$ 7786.02); IRRF tabela mensal (isento até R$ 2259.20, dedução por dependente R$ 189.59).
